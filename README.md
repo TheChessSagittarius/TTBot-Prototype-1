@@ -11,9 +11,12 @@ The main reasons I'm trying to built this robot is to be able to build my own ha
 ## Visuals
 
 ### 3D Model
+Note: There is a lot of tuning to be done with this robot and its design. I have not included the electrical components in my CAD assembly mainly because the height and size of the robot depends on how quickly the ball shoots. I have to tune this so it consistently hits the table so I will first create the shooter and potentially add housing once I've decided a suitable size and height for the robot to be sitting. The electronic component housing may be added later on once I've made a conclusion.
 <img width="1176" height="972" alt="Screenshot 2026-12-04 175724" src="https://github.com/user-attachments/assets/f9aefe90-2aac-4554-bfc3-d2208efa11ba" />
 
 ### Wiring Diagram
+Note: I will not be using a Breadboard so below I just have a simple concept diagram of what the wiring will be like. I may consider a custom PCB in the future but most likely not for this iteration.
+<img width="892" height="1132" alt="image" src="https://github.com/user-attachments/assets/3193f257-a944-4635-902f-8e686f8ed3b5" />
 
 
 ## Repository Structure
