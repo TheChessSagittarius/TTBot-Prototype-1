@@ -3,7 +3,7 @@ title: "TTBot Prototype 1"
 github: "https://github.com/TheChessSagittarius/TTBot-Prototype-1"
 description: "Creating a prototype ping pong robot that shoots balls at varying speeds. This prototype will not yet have an oscillating feature as this is more so a test for the shooting and spin generation mechanism as well as the tube shooter CAD design. This robot is the start for a fully function table tennis robot that I can train with."
 created_at: "2026-12-04"
-total_time: "27h 30m"
+total_time: "29h 30m"
 ---
 
 # December 4, 2026: Created the CAD design for the shooting mechanism
@@ -76,3 +76,12 @@ The length of the time was longer than my previous sessions as I wanted to try a
 ![](https://fabricate.hackclub-assets.com/cc375eab7626899952bcd3cd272b99a496e3d4c376b52893b1cca1d7180ba5cd/image-png/image.png)
 
 **Total time spent: 12h**
+
+# December 9, 2026: Printed the CAD body
+<!-- fabricate:entry 5639 -->
+
+Printed my CAD main prototype structure. I realized that the slots I made on SolidWorks doesn't really match up with the mounting holes for the motor which means I will probably have to drill my own holes so I can secure my motors onto the main body. I've made markings on the 3D prototype of where I need to drill. These holes will for M4 screws to match with the size of the mounting holes on the motor. The tube size seems to be good for the ball as it can fit and move freely.
+
+![](https://fabricate.hackclub-assets.com/87fa5069e6dfdacf08cab9690dac7fb9511000be06e40ed55d28196d615f7abf/image-jpeg/IMG_1063.jpeg)
+
+**Total time spent: 2h**
