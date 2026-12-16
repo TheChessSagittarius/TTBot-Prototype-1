@@ -3,7 +3,7 @@ title: "TTBot Prototype 1"
 github: "https://github.com/TheChessSagittarius/TTBot-Prototype-1"
 description: "Creating a prototype ping pong robot that shoots balls at varying speeds. This prototype will not yet have an oscillating feature as this is more so a test for the shooting and spin generation mechanism as well as the tube shooter CAD design. This robot is the start for a fully function table tennis robot that I can train with."
 created_at: "2026-12-04"
-total_time: "29h 30m"
+total_time: "41h 30m"
 ---
 
 # December 4, 2026: Created the CAD design for the shooting mechanism
@@ -85,3 +85,44 @@ Printed my CAD main prototype structure. I realized that the slots I made on Sol
 ![](https://fabricate.hackclub-assets.com/87fa5069e6dfdacf08cab9690dac7fb9511000be06e40ed55d28196d615f7abf/image-jpeg/IMG_1063.jpeg)
 
 **Total time spent: 2h**
+
+# December 13, 2026: Received and drilled the wheel to fit
+<!-- fabricate:entry 6181 -->
+
+I've received my motors and the wheels. The center wheel hub has a diameter of only 3 mm but the shaft for the motor is 5mm. In addition the shaft is only has around 17mm of usuable thread that I can secure my wheel on but my wheel thickness is 24mm.
+
+To deal with this issue, I had to counterbore the wheel such that the nut for the shaft could be secured onto securely onto the shaft. I also had to widen the hub diameter so that the shaft would fit into the hole. To drill it, I used a 3/16" drill bit which is slightly smaller than the M5 shaft but I was able to screw it in to fit.
+
+To create the counterbore I used a 1/2" drill bit as the nut is a cone with a base slightly smaller than half an inch. It was also nice that the wheel hub was hollow so I only had to break the outer layer of plastic to create my counterbore.
+Photos:
+![](https://fabricate.hackclub-assets.com/409c0781fa10c1fd790f5df075ae6998d8ef56dc76651f10c9f7487fadff73b9/image-jpeg/IMG_1082.jpeg)
+![](https://fabricate.hackclub-assets.com/a18d6bdfc5676a2094c140f84876cddacbc7163dfd76b84653af4581d2a7e76b/image-jpeg/IMG_1081.jpeg)
+![](https://fabricate.hackclub-assets.com/d9288239a64aee045be9972471150fcfba9c0db80248955d3e7ddde72da869c9/image-jpeg/IMG_1079.jpeg)
+![](https://fabricate.hackclub-assets.com/27f91c305b9abc636c9921db5ecdb24f78b5c7caecf3607a4ebe68c2051d4666/image-jpeg/IMG_1080.jpeg)
+![](https://fabricate.hackclub-assets.com/6a5513bb84887515a4434649b6542258f49227aa364e8b2af01b3cff925a872e/image-jpeg/IMG_1083.jpeg)
+
+**Total time spent: 5h**
+
+# December 14, 2026: Drilled the Holes and mounted motors
+<!-- fabricate:entry 6320 -->
+
+I've successfully drilled the holes for my M4 on my main body so I can mount the motors. I don't remember the exact drill bit that I used but it was slightly larger than 4mm which was still fine because I just used a nut to secure it. I used 12mm long screws to secure my motors. The basic concept of this robot is coming along nicely.
+![](https://fabricate.hackclub-assets.com/20dff701eb8b65653570c79bb29ae164c09309bd28b5af1c54c27bd593896132/image-jpeg/IMG_1085.jpeg)
+![](https://fabricate.hackclub-assets.com/ab6723052f4ec9f0d54c619ded5bdc5eb75d17d4d3e995ef8c10aeaf06d1126c/image-jpeg/IMG_1084.jpeg)
+In the photo you can see my original slots I made on Solidworks and the drilled holes I had to made. even though my CAD was off, it's nice that I was able to salvage my print.
+
+**Total time spent: 3h**
+
+# December 16, 2026: Soldering parts
+<!-- fabricate:entry 6512 -->
+
+There were a few components which I had to solder. The first my brushless motors did not come with the bullet connectors which I could plug into the ESC so I had to solder these on. I filled the cup of the bullet connector with solder and placed the wire in. In the photo below you can see the motor that I had and also the bullet connectors I soldered which are plugged into the ESC. I wrapped it in electrical tape to keep it secure.
+![](https://fabricate.hackclub-assets.com/e713f603fc8f6aeb22fdeb4ca5853483449dea023046d3e7ded55ebf8373772d/image-jpeg/IMG_1106.jpeg)
+
+I also had to solder 2 female XT60 Connectors to 1 male one as I need my LiPo battery to power both motors. The male connector goes into the battery and the 2 female which I've connected in parallel connect to the ESCs. Because the XT60 wires were very thick, I had to strip them and intertwine them so I could solder it. I'm not that experienced with soldering so ensuring that they were connected properly was a bit difficult and I had to use a lot of solder. I used a multimeter to check that the connection would hold and wrapped it with electrical tape.
+![](https://fabricate.hackclub-assets.com/f3e9cac04c83b92a199c994b11404a10877d83f07942197b2dd472bd87e71a9d/image-jpeg/IMG_1104.jpeg)
+![](https://fabricate.hackclub-assets.com/46bda4a7a9b3de2015d3d09577bd737351fba6db3e7ed3433b5dfee7fee0b78e/image-jpeg/IMG_1105.jpeg)
+
+With all of this done I can begin my initial testing with the code and my ESP32 and see how well it works.
+
+**Total time spent: 4h**
