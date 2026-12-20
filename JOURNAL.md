@@ -3,7 +3,7 @@ title: "TTBot Prototype 1"
 github: "https://github.com/TheChessSagittarius/TTBot-Prototype-1"
 description: "Creating a prototype ping pong robot that shoots balls at varying speeds. This prototype will not yet have an oscillating feature as this is more so a test for the shooting and spin generation mechanism as well as the tube shooter CAD design. This robot is the start for a fully function table tennis robot that I can train with."
 created_at: "2026-12-04"
-total_time: "41h 30m"
+total_time: "45h 30m"
 ---
 
 # December 4, 2026: Created the CAD design for the shooting mechanism
@@ -124,5 +124,21 @@ I also had to solder 2 female XT60 Connectors to 1 male one as I need my LiPo ba
 ![](https://fabricate.hackclub-assets.com/46bda4a7a9b3de2015d3d09577bd737351fba6db3e7ed3433b5dfee7fee0b78e/image-jpeg/IMG_1105.jpeg)
 
 With all of this done I can begin my initial testing with the code and my ESP32 and see how well it works.
+
+**Total time spent: 4h**
+
+# December 20, 2026: made edits to submission and began testing
+<!-- fabricate:entry 7091 -->
+
+**## I made the changes to design review so that it has all the information I was previously missing. The Bill of Materials is updated with links and prices and the tier was updated to Tier 4.**
+
+
+I also began some preliminary testing in my room and got the robot spinning. I connected my ESP-32 to the ESCs through my breadboard and uploaded my test code into my MCU. My LiPo battery was connected to my soldered y harness to power the motors. I've attached some videos below of it shooting no-spin, and left and right sidespin. 
+
+![](https://fabricate.hackclub-assets.com/31e9fb334399121773bcaaf8b14c9dcb0bfbd22b56594d6dc5cb733f7f2a8422/video-quicktime/IMG_1074.mov)
+![](https://fabricate.hackclub-assets.com/ef18225b841cbb72cfae197137a2e20cce5f5d465449837abb82e9db61224e72/video-quicktime/IMG_1073.mov)
+![](https://fabricate.hackclub-assets.com/8b32c5a882439f79cadcce1cd9d90393dfaf2d9aacee392fcfaab085dc5f7073/video-quicktime/IMG_1075.mov)
+
+I think that I'm satisfied with the amount of spin on the ball. In the videos it's clear that it curves due to the sidespin. However, I probably have to tune the speeds for the different spins so that the range for the shots are around the same.
 
 **Total time spent: 4h**
